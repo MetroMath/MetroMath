@@ -387,12 +387,31 @@ a:hover {
     margin-bottom: 0;
 }
 
+/* Footer row: website button on the left, donation total on the right */
+.partner-footer {
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
 .partner-list .partner-amount {
-    margin-bottom: .35rem;
+    margin: 0;
+    text-align: right;
     font-family: var(--font-head);
-    font-size: 1.125rem;
+    font-size: 1.5rem;
     font-weight: 700;
-    color: var(--orange-dark);
+    line-height: 1;
+    color: var(--slate-dark);
+}
+
+.partner-amount span {
+    display: block;
+    margin-bottom: .3rem;
+    font-family: var(--font-body);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
 }
 
 
