@@ -387,6 +387,14 @@ a:hover {
     margin-bottom: 0;
 }
 
+.partner-list .partner-amount {
+    margin-bottom: .35rem;
+    font-family: var(--font-head);
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--orange-dark);
+}
+
 
 /*** Past competitions ***/
 .competition + .competition {
